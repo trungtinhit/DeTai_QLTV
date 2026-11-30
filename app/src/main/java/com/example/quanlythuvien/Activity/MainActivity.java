@@ -126,10 +126,9 @@ public class MainActivity extends AppCompatActivity {
             public boolean onNavigationItemSelected(@NonNull MenuItem item) {
                 int itemId = item.getItemId();
 
-                if (itemId == R.id.nav_drawer_thong_ke) {
-                    Toast.makeText(MainActivity.this, "Làm biếng chưa code", Toast.LENGTH_SHORT).show();
-                } else if (itemId == R.id.nav_drawer_doi_mk) {
-                    Toast.makeText(MainActivity.this, "Làm biếng chưa code", Toast.LENGTH_SHORT).show();
+                /*if (itemId == R.id.nav_drawer_thong_ke) {
+                    Toast.makeText(MainActivity.this, "Làm biếng chưa code", Toast.LENGTH_SHORT).show();*/
+                if (itemId == R.id.nav_drawer_doi_mk) {                    Toast.makeText(MainActivity.this, "Làm biếng chưa code", Toast.LENGTH_SHORT).show();
                 } else if (itemId == R.id.nav_drawer_dang_xuat) {
                     // Hiện hộp thoại xác nhận đăng xuất
                     ShowDialogDangXuat();
